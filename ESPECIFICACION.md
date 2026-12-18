@@ -62,7 +62,7 @@
 - **Autenticación:** exige huella de clase fuerte en cada uso de la llave. No valen PIN ni patrón. Crear pide dos huellas y abrir o firmar, una.
 - **Cambio de huellas:** si cambia el conjunto de huellas, el chip invalida la llave y la billetera se recupera con las 12 palabras.
 - **Clave de TRON:** se descifra en memoria solo para firmar y se borra a continuación.
-- **Archivo de la billetera:** autenticado, de modo que cualquier alteración impide abrirlo. Solo se abre en ese dispositivo. Tope de lectura de 16 KiB.
+- **Archivo de la billetera:** autenticado, de modo que cualquier alteración impide abrirlo. Solo se abre en ese dispositivo.
 - **Frase de recuperación:**
   - Se introduce con un teclado propio, no con el del sistema.
   - Capturas, grabación y vista previa de recientes bloqueadas.
@@ -70,13 +70,12 @@
 - **Superposiciones:** ignora toques bajo ventanas superpuestas.
 - **Copias:** copia de seguridad en la nube desactivada.
 - **Red:**
-  - Solo HTTPS.
-  - Comprobación de revocación de certificados obligatoria. La única excepción en claro son las listas de revocación de 13 autoridades.
-  - Certificados inválidos rechazados.
-- **Autocomprobación en cada arranque:** repite derivaciones, un envío y firmas de referencia, y las compara con valores conocidos. Si no coinciden, no abre.
+  - Todas las conexiones de la cartera usan HTTPS.
+  - Se exige comprobar la revocación de los certificados y se rechazan los inválidos.
+- **Autocomprobación criptográfica en cada arranque.** Si falla, la cartera no abre.
 - **Datos locales:**
   - La clave de TronGrid, las operaciones pendientes y lo firmado en espera se guardan cifrados con una llave aparte del chip.
-  - El registro de actividad tiene tope de 256 KB y 30 días, y no contiene claves ni palabras.
+  - El registro de actividad tiene tope de tamaño y de antigüedad, y no contiene claves ni palabras.
 
 ## 9. Datos de School On-Chain (47 herramientas en 6 temas)
 Se leen de ficheros fijos y de solo lectura de la web de School On-Chain. Cada pantalla muestra la hora de lectura, y los datos se renuevan cada 6 horas. Encima va el bloque «Tu cuenta»: bloqueo de Tether sobre tu dirección, posición en JustLend, cuánto recibirías al vender y riesgo diario.
