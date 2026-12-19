@@ -165,5 +165,5 @@ Los temas «Riesgo y liquidez» y «Tu cuenta» se calculan con lo que hay en la
 ## 13. Limitaciones
 - Solo red TRON.
 - Sin custodia: si se pierden el móvil y las 12 palabras, no hay recuperación.
-- Sin clave de TronGrid propia, la consulta de mercados tarda unos 3 minutos frente a unos 20 segundos con ella. Se configura en Ajustes.
+- Sin clave de TronGrid propia, la consulta de mercados tarda unos 2 minutos frente a unos 10 segundos con ella. Se configura en Ajustes.
 - JustLend y la gestión de permisos de tokens solo están en la red real.
