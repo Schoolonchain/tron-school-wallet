@@ -16,8 +16,8 @@ Cartera de TRON para Android, sin custodia. Se acabó buscar energía: compara a
 
 Antes de instalarla, calcula la huella SHA-256 del archivo y compárala con la de la tabla de abajo. Si no es idéntica, no la instales.
 
-- Windows: `certutil -hashfile TRON-SCHOOL-WALLET-1.4.apk SHA256`
-- Linux: `sha256sum TRON-SCHOOL-WALLET-1.4.apk` · macOS: `shasum -a 256 TRON-SCHOOL-WALLET-1.4.apk`
+- Windows: `certutil -hashfile TRON-SCHOOL-WALLET-1.4.1.apk SHA256`
+- Linux: `sha256sum TRON-SCHOOL-WALLET-1.4.1.apk` · macOS: `shasum -a 256 TRON-SCHOOL-WALLET-1.4.1.apk`
 
 Todas las versiones van firmadas con el mismo certificado. Su huella SHA-256 (se ve con `apksigner verify --print-certs`) es:
 `ce3e2d675f1d7a76b07596998a568d2973ae07b54a316ca078e6363e06d53502`
@@ -34,8 +34,8 @@ Non-custodial TRON wallet for Android. No more hunting for energy: it compares t
 
 Before installing, compute the SHA-256 of the file and compare it with the table below. If it is not identical, do not install it.
 
-- Windows: `certutil -hashfile TRON-SCHOOL-WALLET-1.4.apk SHA256`
-- Linux: `sha256sum TRON-SCHOOL-WALLET-1.4.apk` · macOS: `shasum -a 256 TRON-SCHOOL-WALLET-1.4.apk`
+- Windows: `certutil -hashfile TRON-SCHOOL-WALLET-1.4.1.apk SHA256`
+- Linux: `sha256sum TRON-SCHOOL-WALLET-1.4.1.apk` · macOS: `shasum -a 256 TRON-SCHOOL-WALLET-1.4.1.apk`
 
 Every release is signed with the same certificate. Its SHA-256 (shown by `apksigner verify --print-certs`) is:
 `ce3e2d675f1d7a76b07596998a568d2973ae07b54a316ca078e6363e06d53502`
@@ -44,6 +44,7 @@ Every release is signed with the same certificate. Its SHA-256 (shown by `apksig
 
 | Versión · Version | Fecha · Date | Archivo · File | SHA-256 |
 |---|---|---|---|
+| [1.4.1](https://github.com/Schoolonchain/tron-school-wallet/releases/tag/v1.4.1) | 2026-12-31 | `TRON-SCHOOL-WALLET-1.4.1.apk` | `4cef3bb08dddee1143687b08f92454fe8ace26e521a7ad09dbc400316d7d4fea` |
 | [1.4](https://github.com/Schoolonchain/tron-school-wallet/releases/tag/v1.4) | 2026-12-27 | `TRON-SCHOOL-WALLET-1.4.apk` | `dd0cdbf7d4549b98606dedd23a77287402b52eeb59b02906bb4391fdda9e2dee` |
 | [1.1.12](https://github.com/Schoolonchain/tron-school-wallet/releases/tag/v1.1.12) | 2026-12-21 | `TRON-SCHOOL-WALLET-1.1.12.apk` | `21334485db10f6b9e206e96b9d575ce55972b0981419998b5a1ebb09059b2604` |
 | [1.1.9](https://github.com/Schoolonchain/tron-school-wallet/releases/tag/v1.1.9) | 2026-12-20 | `TRON-SCHOOL-WALLET-1.1.9.apk` | `0960b51dabccd66f400bca0ef9e3cf03b06445ace076ff2ed475445c7fc03c85` |
